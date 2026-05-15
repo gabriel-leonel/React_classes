@@ -42,6 +42,7 @@ function PokemonList() {
         onChange={(e) => setFiltro(e.target.value)}
         placeholder="Ex.: char"
       />
+      <p>Mostrando {listaFiltrada.length} Pokémon(s)</p>
 
       {
         listaFiltrada.length > 0 ? (
