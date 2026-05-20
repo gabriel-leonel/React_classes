@@ -1,28 +1,8 @@
 
 import { useState } from 'react'
 import PokemonCard from './PokemonCard'
+import {POKEMONS} from "../data/pokemons.js"
 
-const POKEMONS = [
-  {
-    id: 25,
-    name: 'Pikachu',
-    type: 'Elétrico',
-    imageUrl: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png'
-  },
-  {
-    id: 1,
-    name: 'Bulbasaur',
-    type: 'Grama / Veneno',
-    imageUrl: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png'
-  },
-  {
-    id: 7,
-    name: 'Squirtle',
-    type: 'Água',
-    imageUrl: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png'
-  },
-
-]
 
 function PokemonList() {
   const [pokemons] = useState(POKEMONS)
@@ -42,6 +22,7 @@ function PokemonList() {
         onChange={(e) => setFiltro(e.target.value)}
         placeholder="Ex.: char"
       />
+      <p>Mostrando {listaFiltrada.length} Pokémon(s)</p>
 
       {
         listaFiltrada.length > 0 ? (
