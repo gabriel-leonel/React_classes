@@ -1,9 +1,9 @@
 function Navbar() {
   return (
     <nav>
-      <a href="#">Início</a>
-      <a href="#">Pokémon</a>
-      <a href="#">Sobre</a>
+      <a href="/">Início</a>
+      <a href="/pokemon">Pokémon</a>
+      <a href="/about">Sobre</a>
     </nav>
   )
 }
